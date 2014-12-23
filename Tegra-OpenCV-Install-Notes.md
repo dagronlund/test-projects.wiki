@@ -1,0 +1,7 @@
+The point of these instructions might not be obvious regarding the purpose of this repo, but at this point I am using this a clearing house for whatever crazed ideas I have next.
+
+1. Image the Jetson board with the latest images provided by NVidia. This does require a Linux image, but can also be done inside of a VM. After signing up for the NVidia developer program, follow the instructions posted here: [https://developer.nvidia.com/linux-tegra-rel-21](https://developer.nvidia.com/linux-tegra-rel-21).
+2. Download the OpenCV source files from here [https://github.com/Itseez/opencv/releases/tag/2.4.9](https://github.com/Itseez/opencv/releases/tag/2.4.9) and follow the instructions on this page up until closing the cmake gui [http://choorucode.com/2013/07/17/how-to-build-opencv-on-ubuntu/](http://choorucode.com/2013/07/17/how-to-build-opencv-on-ubuntu/).
+3. In the CMake GUI remove any CUDA architectures 1.x and below.
+4. If you are compiling on the Jetson board the onboard memory will not be sufficient to compile OpenCV. Create a 4gb swapfile as outlined in this tutorial [https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-12-04](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-12-04) but make a file with 4096k blocks instead of 256k.
+4. Continue with the tutorial above about building OpenCV but make sure to use make -j, otherwise the compile time will be unnecessarily long. 

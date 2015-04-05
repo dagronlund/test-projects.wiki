@@ -24,4 +24,14 @@ The following instructions were done using a Windows 8.1 64-bit machine, with Py
     bootstrap
     bjam --user-config=user-config.jam --with-python python-debugging=on threading=multi variant=debug link=shared address-model=64 stage
 
-5. 
+5. My notes on building for Python 3.4.2
+    - Search for patchlevel.h and change python version appropriately
+    - Add the following code to cvisualmodule.cpp around line 28
+        PyObject *boost::python::detail::current_scope;
+    - Install numpy python with PIP and WHEEL
+    - This is really important
+        libboost_python3-vc90-mt-s-1_43.lib (and then change the name in win_libs to libboost_python-vc90-mt-s-1_43.lib)
+
+6. Download the Numpy installer from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy), making sure to download the last one in the list, which should be for Python 3.4.+ and a 64-bit machine.
+
+7. In the VPython sources, find the vpython-config.h file and comment the line `#define isnan _isnan`

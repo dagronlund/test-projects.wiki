@@ -8,7 +8,8 @@ The following instructions were done using a Windows 8.1 64-bit machine, with Py
 2. After extracting the files in the archive navigate to the PCBuild folder and open the solution file named pcbuild.sln in Visual Studio. Then select debugging and x64 as the build options and build the entire solution. Then repeat but instead select release. A large number of errors should be thrown both times, but won't affect the core python build. For some reason Boost requires both the release and debug python binaries, so this is done to accommodate that.
 
 Boost Build Command:
-`bjam --user-config=user-config.jam --with-python python-debugging=on threading=multi variant=debug link=shared address-model=64 stage`
+`bootstrap
+bjam --user-config=user-config.jam --with-python python-debugging=on threading=multi variant=debug link=shared address-model=64 stage`
 
 user-config.jam
 using python : 3.4

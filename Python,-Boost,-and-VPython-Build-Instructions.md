@@ -12,7 +12,7 @@ The following instructions were done using a Windows 8.1 64-bit machine, with Py
 2. After extracting the files in the archive navigate to the PCBuild folder and open the solution file named pcbuild.sln in Visual Studio. Then select debugging and x64 as the build options and build the entire solution. Then repeat but instead select release. A large number of errors should be thrown both times, but won't affect the core python build. For some reason Boost requires both the release and debug python binaries, so this is done to accommodate that.
 3. Download the Boost libraries from [here](http://www.boost.org/users/download/) and extract them to good location. Then create a file in the boost_#_## folder named `user-config.jam` and paste the following code, substituting `<python_dir>` for the location of the python runtime you just built. All `\` in the path also need to replaced with `\\` for bjam to properly parse it.
 
-    using python : 3.4
+>    using python : 3.4
                  : <python_dir>\\PCbuild\\amd64\\python_d.exe
                  : <python_dir>\\Include <python_dir>\\PC
                  : <python_dir>\\PCbuild\\amd64

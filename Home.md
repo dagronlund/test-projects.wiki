@@ -1,3 +1,1 @@
-Welcome to the wiki! Like pandas, well here is one:
-
-Right now just some basic notes and information regarding the system, hopefully in-depth tutorials and articles later.
+Welcome, weary traveler! ...Nah, scratch that, I honestly don't know what I am typing but hopefully that comes out as humorous to someone. If by some strange chance you manage to find yourself here, on this particularly hidden and nondescript Github-Wiki page, then by all means welcome! At the moment I am just keeping some random notes here for my code-base, maybe later this will morph into comprehensible documentation.
